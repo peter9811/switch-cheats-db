@@ -21,5 +21,5 @@ All credits go to the authors of the cheat codes.
 ## Cheats count
 
 <!-- STATS_START -->
-60000 cheats in 2600 titles/5700 updates
+56982 cheats in 2501 titles/3766 updates
 <!-- STATS_END -->
